@@ -5,7 +5,7 @@ let _db;
 
 const mongoConnect = callback => {
   MongoClient.connect(
-    'mongodb+srv://oobr_db_user:kObusinka1016@cluster0.1vakisb.mongodb.net/shop?retryWrites=true'
+    ''
   )
     .then(client => {
       console.log('Connected!');
